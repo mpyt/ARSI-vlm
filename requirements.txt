@@ -1,0 +1,7 @@
+# ARSI-VLM - Python libraries
+#
+# NOTE: this installs the Ollama *Python client* only. The Ollama *server* is a
+# separate program (installed by setup.sh via the official install script).
+
+ollama>=0.3.0
+pillow>=10.0.0
